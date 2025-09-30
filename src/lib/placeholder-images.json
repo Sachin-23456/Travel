@@ -1,3 +1,82 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A beautiful landscape with mountains and a lake at sunset.",
+      "imageUrl": "https://images.unsplash.com/photo-1595076590135-e070743b31c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtb3VudGFpbiUyMGxha2V8ZW58MHx8fHwxNzU5MTQ5Nzc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain lake"
+    },
+    {
+      "id": "paris-main",
+      "description": "The Eiffel Tower in Paris on a sunny day.",
+      "imageUrl": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxFaWZmZWwlMjBUb3dlcnxlbnwwfHx8fDE3NTkxNjgzNTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Eiffel Tower"
+    },
+    {
+      "id": "paris-gallery-1",
+      "description": "The Louvre Museum pyramid.",
+      "imageUrl": "https://images.unsplash.com/photo-1500039436846-25ae2f11882e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxMb3V2cmUlMjBNdXNldW18ZW58MHx8fHwxNzU5MTk0MjE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Louvre Museum"
+    },
+    {
+      "id": "paris-gallery-2",
+      "description": "A charming street in Montmartre.",
+      "imageUrl": "https://images.unsplash.com/photo-1585944285854-d06c019aaca3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxQYXJpcyUyMHN0cmVldHxlbnwwfHx8fDE3NTkyMTgxODd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Paris street"
+    },
+    {
+      "id": "paris-gallery-3",
+      "description": "The Notre-Dame Cathedral before the fire.",
+      "imageUrl": "https://images.unsplash.com/photo-1652117524569-40da9d1a2e45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxOb3RyZS1EYW1lJTIwQ2F0aGVkcmFsfGVufDB8fHx8MTc1OTI1Mzc5M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Notre-Dame Cathedral"
+    },
+    {
+      "id": "tokyo-main",
+      "description": "Shibuya Crossing in Tokyo at night.",
+      "imageUrl": "https://images.unsplash.com/photo-1715607817921-aa6417a19dbd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxTaGlidXlhJTIwQ3Jvc3Npbmd8ZW58MHx8fHwxNzU5MTk0MjE1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Shibuya Crossing"
+    },
+    {
+      "id": "tokyo-gallery-1",
+      "description": "Senso-ji Temple in Asakusa.",
+      "imageUrl": "https://images.unsplash.com/photo-1697168248031-7a8333f70930?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxTZW5zby1qaSUyMFRlbXBsZXxlbnwwfHx8fDE3NTkyNTM3OTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Senso-ji Temple"
+    },
+    {
+      "id": "tokyo-gallery-2",
+      "description": "The Tokyo Skytree against a clear sky.",
+      "imageUrl": "https://images.unsplash.com/photo-1681685544703-fd783db99515?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxUb2t5byUyMFNreXRyZWV8ZW58MHx8fHwxNzU5MjUzNzkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Tokyo Skytree"
+    },
+    {
+      "id": "tokyo-gallery-3",
+      "description": "A peaceful garden in Tokyo.",
+      "imageUrl": "https://images.unsplash.com/photo-1742822482836-5e82731771f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxUb2t5byUyMGdhcmRlbnxlbnwwfHx8fDE3NTkyNTM3OTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Tokyo garden"
+    },
+    {
+      "id": "bali-main",
+      "description": "The terraced rice paddies of Bali.",
+      "imageUrl": "https://images.unsplash.com/photo-1739158161770-abd1cdb74bc6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxCYWxpJTIwcmljZSUyMHBhZGRpZXN8ZW58MHx8fHwxNzU5MjUzNzkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Bali rice paddies"
+    },
+    {
+      "id": "bali-gallery-1",
+      "description": "A traditional Balinese temple gate.",
+      "imageUrl": "https://images.unsplash.com/photo-1604842937136-1648761a6256?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxCYWxpJTIwdGVtcGxlfGVufDB8fHx8MTc1OTE2ODM1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Bali temple"
+    },
+    {
+      "id": "bali-gallery-2",
+      "description": "A pristine beach in Bali with clear blue water.",
+      "imageUrl": "https://images.unsplash.com/photo-1691945686257-c22b00463104?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxCYWxpJTIwYmVhY2h8ZW58MHx8fHwxNzU5MjUzNzkzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Bali beach"
+    },
+    {
+      "id": "bali-gallery-3",
+      "description": "A monkey in the Ubud Monkey Forest.",
+      "imageUrl": "https://images.unsplash.com/photo-1715534344875-4c2d28b1ef17?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxVYnVkJTIwbW9ua2V5fGVufDB8fHx8MTc1OTI1Mzc5M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "Ubud monkey"
+    }
+  ]
 }
